@@ -1,0 +1,3 @@
+model,train_s,predict_s,n_param
+SVR,39.5530481338501,1.583644151687622,3 hiperparameter
+TimeMixer,42.28561353683472,0.5272958278656006,"34,572 bobot x 3 seed"
